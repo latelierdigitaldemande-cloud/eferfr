@@ -1,0 +1,813 @@
+<html lang="fr" class="scroll-smooth"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safety Transport - Chauffeur Privé Premium</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&amp;display=swap" rel="stylesheet">
+    <style>
+      body { font-family: 'Inter', sans-serif; }
+
+      /* Custom scrollbar */
+      ::-webkit-scrollbar { width: 6px; }
+      ::-webkit-scrollbar-track { background: #0c0a09; }
+      ::-webkit-scrollbar-thumb { background: #292524; border-radius: 10px; }
+      ::-webkit-scrollbar-thumb:hover { background: #44403c; }
+
+      /* Inputs styling */
+      ::-webkit-calendar-picker-indicator { filter: invert(1); opacity: 0.4; cursor: pointer; }
+
+      /* Remove default details marker */
+      details > summary { list-style: none; }
+      details > summary::-webkit-details-marker { display: none; }
+
+      /* Scroll Animations */
+      .reveal {
+          opacity: 0;
+          transform: translateY(30px);
+          transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+      .reveal.active {
+          opacity: 1;
+          transform: translateY(0);
+      }
+      .delay-100 { transition-delay: 100ms; }
+      .delay-200 { transition-delay: 200ms; }
+      .delay-300 { transition-delay: 300ms; }
+
+      /* Subtle glows */
+      .glow-effect {
+          position: absolute;
+          width: 150px;
+          height: 150px;
+          background: radial-gradient(circle, rgba(255,255,255,0.03) 0%, rgba(0,0,0,0) 70%);
+          border-radius: 50%;
+          pointer-events: none;
+          z-index: 0;
+      }
+    </style>
+  </head>
+  <body class="bg-stone-950 text-stone-300 antialiased overflow-x-hidden relative min-h-screen selection:bg-stone-800 selection:text-white">
+    <!-- Background Base -->
+    <div class="fixed inset-0 z-0 bg-stone-950 pointer-events-none">
+      <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-stone-900/40 via-stone-950 to-stone-950"></div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="fixed top-0 inset-x-0 z-50 flex items-center justify-between px-6 py-6 w-full max-w-7xl mx-auto backdrop-blur-md bg-stone-950/50 border-b border-white/5 transition-all duration-300">
+      <div class="flex items-center gap-4">
+        <button class="text-stone-400 hover:text-white transition-colors" aria-label="Menu">
+          <iconify-icon icon="solar:hamburger-menu-linear" width="24" style="stroke-width: 1.5;"></iconify-icon>
+        </button>
+      </div>
+
+      <div class="absolute left-1/2 -translate-x-1/2">
+        <!-- Typographic Logo -->
+        <a href="#" class="text-base font-medium tracking-tighter uppercase text-white hover:opacity-80 transition-opacity">
+          SAFETY TRANSPORT
+        </a>
+      </div>
+
+      <div class="flex items-center gap-6 text-sm font-normal text-stone-400 hidden md:flex">
+        <a href="#services" class="hover:text-white transition-colors">
+          Services
+        </a>
+        <a href="#fleet" class="hover:text-white transition-colors">Flotte</a>
+        <a href="#business" class="hover:text-white transition-colors">
+          Business
+        </a>
+        <a href="#contact" class="hover:text-white transition-colors">
+          Contact
+        </a>
+      </div>
+    </header>
+
+    <!-- Main Content Wrapper -->
+    <main class="relative z-10 flex flex-col items-center w-full">
+      <!-- Hero Section -->
+      <section class="relative w-full min-h-screen flex flex-col items-center justify-center pt-32 pb-20 px-4 text-center rounded-b-[2.5rem] md:rounded-b-[4rem] overflow-hidden border-b border-white/10 z-10 bg-stone-950/50 shadow-[0_20px_50px_rgba(0,0,0,0.5)]">
+        <!-- Background Image for Hero -->
+        <div class="absolute inset-0 z-[-1] overflow-hidden">
+          <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/917d6f93-fb36-439a-8c48-884b67b35381_1600w.jpg" alt="Paris Chauffeur" class="w-full h-full object-cover object-center opacity-20">
+          <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-stone-950/80 to-transparent"></div>
+        </div>
+
+        <div class="bg-white/10 border border-white/20 rounded-full px-5 py-2 text-xs font-semibold tracking-wide text-white mb-8 backdrop-blur-md reveal flex items-center gap-2 shadow-xl">
+          <img src="https://upload.wikimedia.org/wikipedia/en/c/c3/Flag_of_France.svg" alt="France" class="w-4 h-4 rounded-full object-cover">
+          <span class="opacity-90">Chauffeur Privé Paris</span>
+        </div>
+
+        <div class="flex flex-col items-center mb-10 reveal delay-100">
+          <h1 class="text-6xl md:text-8xl lg:text-[7.5rem] font-semibold tracking-tighter text-white mb-4 leading-none">
+            Safety
+            <br>
+            Transport.
+          </h1>
+          <p class="mt-6 text-lg md:text-xl text-stone-300 max-w-lg font-light leading-relaxed">
+            Votre chauffeur privé premium.
+            <br class="hidden md:block">
+            Disponibilité immédiate à Paris et en Europe.
+          </p>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-center gap-4 reveal delay-200">
+          <a href="#booking" class="bg-white text-stone-950 px-8 py-3.5 rounded-full font-medium text-sm hover:bg-stone-200 transition-all duration-300 flex items-center gap-2">
+            Réserver un trajet
+            <iconify-icon icon="solar:arrow-right-linear" width="18" style="stroke-width: 1.5;"></iconify-icon>
+          </a>
+          <a href="tel:+33782274920" class="px-8 py-3.5 rounded-full font-medium text-sm text-white border border-white/10 hover:bg-white/5 transition-all duration-300 flex items-center gap-2">
+            <iconify-icon icon="solar:phone-calling-linear" width="18" style="stroke-width: 1.5;"></iconify-icon>
+            +33 7 82 27 49 20
+          </a>
+        </div>
+      </section>
+      <section class="w-full max-w-7xl mx-auto py-12 px-6 border-b border-white/5 reveal flex flex-col items-center opacity-60 hover:opacity-100 transition-opacity duration-500">
+        <p class="text-xs text-stone-500 uppercase tracking-widest font-semibold mb-8 text-center">
+          Ils nous font confiance
+        </p>
+        <div class="flex flex-wrap justify-center items-center gap-10 md:gap-24 grayscale opacity-80">
+          <iconify-icon icon="simple-icons:mercedes" width="40" class="text-stone-400"></iconify-icon>
+          <iconify-icon icon="simple-icons:marriott" width="60" class="text-stone-400"></iconify-icon>
+          <iconify-icon icon="simple-icons:airfrance" width="80" class="text-stone-400"></iconify-icon>
+          <iconify-icon icon="simple-icons:louisvuitton" width="60" class="text-stone-400"></iconify-icon>
+          <iconify-icon icon="simple-icons:rolex" width="60" class="text-stone-400"></iconify-icon>
+        </div>
+      </section>
+
+      <!-- Coverage / Europe Section -->
+      <section class="w-full max-w-7xl mx-auto py-24 px-6 border-t border-white/5 reveal">
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 gap-6">
+          <div class="max-w-xl">
+            <h2 class="text-2xl md:text-3xl font-medium tracking-tight text-white mb-4">
+              Une présence européenne
+            </h2>
+            <p class="text-sm text-stone-400 font-light leading-relaxed">
+              Bien que notre centre d'opérations soit situé à Paris, notre
+              réseau et nos chauffeurs qualifiés assurent vos liaisons longue
+              distance vers les principales capitales et métropoles européennes
+              en toute sérénité.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+          <!-- Location Cards -->
+          <div class="border border-white/5 rounded-2xl p-6 bg-stone-900/20 flex flex-col items-center justify-center gap-3 hover:bg-white/5 transition-colors duration-300">
+            <iconify-icon icon="solar:map-point-linear" width="24" class="text-white/60" style="stroke-width: 1.5;"></iconify-icon>
+            <span class="text-sm font-normal text-white">Paris</span>
+          </div>
+          <div class="border border-white/5 rounded-2xl p-6 bg-stone-900/20 flex flex-col items-center justify-center gap-3 hover:bg-white/5 transition-colors duration-300">
+            <iconify-icon icon="solar:routing-2-linear" width="24" class="text-white/60" style="stroke-width: 1.5;"></iconify-icon>
+            <span class="text-sm font-normal text-white">Toute la France</span>
+          </div>
+          <div class="border border-white/5 rounded-2xl p-6 bg-stone-900/20 flex flex-col items-center justify-center gap-3 hover:bg-white/5 transition-colors duration-300">
+            <iconify-icon icon="solar:city-linear" width="24" class="text-white/60" style="stroke-width: 1.5;"></iconify-icon>
+            <span class="text-sm font-normal text-white">Munich</span>
+          </div>
+          <div class="border border-white/5 rounded-2xl p-6 bg-stone-900/20 flex flex-col items-center justify-center gap-3 hover:bg-white/5 transition-colors duration-300">
+            <iconify-icon icon="solar:buildings-2-linear" width="24" class="text-white/60" style="stroke-width: 1.5;"></iconify-icon>
+            <span class="text-sm font-normal text-white">Milan</span>
+          </div>
+          <div class="border border-white/5 rounded-2xl p-6 bg-stone-900/20 flex flex-col items-center justify-center gap-3 hover:bg-white/5 transition-colors duration-300">
+            <iconify-icon icon="solar:point-on-map-linear" width="24" class="text-white/60" style="stroke-width: 1.5;"></iconify-icon>
+            <span class="text-sm font-normal text-white">Berlin</span>
+          </div>
+          <div class="border border-white/5 rounded-2xl p-6 bg-stone-900/20 flex flex-col items-center justify-center gap-3 hover:bg-white/5 transition-colors duration-300">
+            <iconify-icon icon="solar:map-arrow-up-linear" width="24" class="text-white/60" style="stroke-width: 1.5;"></iconify-icon>
+            <span class="text-sm font-normal text-white">Amsterdam</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section id="services" class="w-full max-w-7xl mx-auto py-24 px-6 border-t border-white/5">
+        <div class="mb-16 reveal">
+          <h2 class="text-2xl md:text-3xl font-medium tracking-tight text-white mb-4">
+            Nos services sur-mesure
+          </h2>
+          <p class="text-sm text-stone-400 font-light max-w-2xl">
+            Des solutions de transport adaptées à vos exigences, garantissant
+            ponctualité, discrétion et confort absolu.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Service 1 -->
+          <div class="group border border-white/5 bg-stone-900/20 rounded-3xl p-8 hover:bg-white/5 transition-all duration-500 relative overflow-hidden reveal">
+            <div class="glow-effect top-0 left-0 group-hover:bg-white/5 transition-colors duration-500"></div>
+            <div class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center mb-6 bg-stone-950 relative z-10">
+              <iconify-icon icon="solar:plane-linear" width="22" class="text-white" style="stroke-width: 1.5;"></iconify-icon>
+            </div>
+            <h3 class="text-lg font-medium tracking-tight text-white mb-3 relative z-10">
+              Aéroports &amp; Gares
+            </h3>
+            <p class="text-sm text-stone-400 font-light leading-relaxed relative z-10">
+              Transferts rapides et ponctuels depuis ou vers CDG, Orly, Gare du
+              Nord, Gare de Lyon. Accueil personnalisé avec pancarte et gestion
+              de vos bagages.
+            </p>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="group border border-white/5 bg-stone-900/20 rounded-3xl p-8 hover:bg-white/5 transition-all duration-500 relative overflow-hidden reveal delay-100">
+            <div class="glow-effect top-0 left-0 group-hover:bg-white/5 transition-colors duration-500"></div>
+            <div class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center mb-6 bg-stone-950 relative z-10">
+              <iconify-icon icon="solar:magic-stick-3-linear" width="22" class="text-white" style="stroke-width: 1.5;"></iconify-icon>
+            </div>
+            <h3 class="text-lg font-medium tracking-tight text-white mb-3 relative z-10">
+              Loisirs &amp; Événements
+            </h3>
+            <p class="text-sm text-stone-400 font-light leading-relaxed relative z-10">
+              Transferts fluides vers Disneyland Paris, vos soirées privées,
+              mariages ou événements sportifs. Profitez de l'instant, nous
+              gérons le trajet.
+            </p>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="group border border-white/5 bg-stone-900/20 rounded-3xl p-8 hover:bg-white/5 transition-all duration-500 relative overflow-hidden reveal delay-200">
+            <div class="glow-effect top-0 left-0 group-hover:bg-white/5 transition-colors duration-500"></div>
+            <div class="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center mb-6 bg-stone-950 relative z-10">
+              <iconify-icon icon="solar:clock-circle-linear" width="22" class="text-white" style="stroke-width: 1.5;"></iconify-icon>
+            </div>
+            <h3 class="text-lg font-medium tracking-tight text-white mb-3 relative z-10">
+              Mise à disposition
+            </h3>
+            <p class="text-sm text-stone-400 font-light leading-relaxed relative z-10">
+              Un chauffeur dédié à l'heure, à la demi-journée ou à la journée.
+              Idéal pour le shopping, les visites touristiques ou les
+              rendez-vous d'affaires successifs.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Business / B2B Section (New) -->
+      <section id="business" class="w-full max-w-7xl mx-auto py-24 px-6 border-t border-white/5 reveal">
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+          <div class="flex flex-col">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-white/10 bg-white/5 text-xs text-stone-300 w-fit mb-6">
+              <iconify-icon icon="solar:case-minimalistic-linear" width="14"></iconify-icon>
+              Service Corporate
+            </div>
+            <h2 class="text-3xl md:text-4xl font-medium tracking-tight text-white mb-6 leading-tight">
+              Des solutions dédiées aux professionnels
+            </h2>
+            <p class="text-sm text-stone-400 font-light leading-relaxed mb-8">
+              Safety Transport propose des comptes corporate sur-mesure pour les
+              entreprises, les hôtels de luxe et les agences événementielles.
+              Optimisez la gestion des déplacements de vos collaborateurs et de
+              vos clients VIP avec un partenaire fiable.
+            </p>
+
+            <ul class="flex flex-col gap-4 mb-8">
+              <li class="flex items-start gap-3">
+                <iconify-icon icon="solar:check-circle-linear" width="20" class="text-white mt-0.5" style="stroke-width: 1.5;"></iconify-icon>
+                <span class="text-sm text-stone-300 font-light">
+                  Facturation simplifiée et relevés mensuels détaillés.
+                </span>
+              </li>
+              <li class="flex items-start gap-3">
+                <iconify-icon icon="solar:check-circle-linear" width="20" class="text-white mt-0.5" style="stroke-width: 1.5;"></iconify-icon>
+                <span class="text-sm text-stone-300 font-light">
+                  Priorité sur les réservations et support client dédié 24/7.
+                </span>
+              </li>
+              <li class="flex items-start gap-3">
+                <iconify-icon icon="solar:check-circle-linear" width="20" class="text-white mt-0.5" style="stroke-width: 1.5;"></iconify-icon>
+                <span class="text-sm text-stone-300 font-light">
+                  Coordination complète pour vos roadshows et grands événements.
+                </span>
+              </li>
+            </ul>
+
+            <a href="#contact" class="text-sm text-white font-medium border-b border-white/20 pb-1 w-fit hover:border-white transition-colors flex items-center gap-2">
+              Ouvrir un compte professionnel
+              <iconify-icon icon="solar:arrow-right-up-linear" width="16"></iconify-icon>
+            </a>
+          </div>
+
+          <div class="relative w-full aspect-square md:aspect-[4/3] rounded-3xl overflow-hidden border border-white/10 bg-stone-900/50 flex items-center justify-center p-8">
+            <!-- Stylized graphic representing business transport -->
+            <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-white/5 to-transparent"></div>
+            <div class="w-full max-w-sm border border-white/10 rounded-2xl bg-stone-950/80 backdrop-blur-md p-6 relative z-10 shadow-2xl">
+              <div class="flex justify-between items-center mb-6 pb-6 border-b border-white/5">
+                <div class="flex items-center gap-3">
+                  <div class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center">
+                    <iconify-icon icon="solar:user-linear" width="16" class="text-white"></iconify-icon>
+                  </div>
+                  <div>
+                    <div class="text-xs text-white font-medium">VIP Guest</div>
+                    <div class="text-xs text-stone-500">Vol AF1234</div>
+                  </div>
+                </div>
+                <span class="text-xs text-stone-400 bg-white/5 px-2 py-1 rounded">
+                  En approche
+                </span>
+              </div>
+              <div class="flex flex-col gap-4">
+                <div class="flex justify-between text-xs">
+                  <span class="text-stone-500">Pick-up</span>
+                  <span class="text-white">Aéroport CDG, Terminal 2E</span>
+                </div>
+                <div class="flex justify-between text-xs">
+                  <span class="text-stone-500">Drop-off</span>
+                  <span class="text-white">Siège Social, Paris 8</span>
+                </div>
+                <div class="flex justify-between text-xs">
+                  <span class="text-stone-500">Véhicule</span>
+                  <span class="text-white">Mercedes Classe S</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Fleet Section -->
+      <section id="fleet" class="w-full max-w-7xl mx-auto py-24 px-6 border-t border-white/5">
+        <div class="mb-16 text-center reveal">
+          <h2 class="text-2xl md:text-3xl font-medium tracking-tight text-white mb-4">
+            Notre Flotte
+          </h2>
+          <p class="text-sm text-stone-400 font-light max-w-2xl mx-auto">
+            Des véhicules de prestige, rigoureusement entretenus, alliant
+            élégance, technologie et sécurité.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Mercedes Classe E -->
+          <div class="group border border-white/5 bg-stone-900/10 rounded-3xl p-6 hover:bg-white/5 transition-colors duration-300 flex flex-col items-center reveal">
+            <div class="w-full aspect-[16/10] flex items-center justify-center mb-6 relative">
+              <div class="absolute inset-0 bg-gradient-to-t from-stone-950 to-transparent z-0"></div>
+              <img src="https://mcslimo.fr/wp-content/uploads/2023/04/eclass.png" alt="Mercedes Classe E" class="w-full object-contain relative z-10 opacity-80 group-hover:opacity-100 transition-opacity">
+            </div>
+            <span class="text-xs text-stone-500 uppercase tracking-widest mb-1">
+              Business
+            </span>
+            <h3 class="text-lg font-medium tracking-tight text-white mb-6">
+              Mercedes Classe E
+            </h3>
+
+            <div class="w-full flex justify-between items-center border-t border-white/5 pt-4 text-xs text-stone-400">
+              <div class="flex items-center gap-1.5">
+                <iconify-icon icon="solar:users-group-rounded-linear" width="16"></iconify-icon>
+                3
+              </div>
+              <div class="flex items-center gap-1.5">
+                <iconify-icon icon="solar:case-minimalistic-linear" width="16"></iconify-icon>
+                3
+              </div>
+              <div class="flex items-center gap-1.5">
+                <iconify-icon icon="solar:wi-fi-router-linear" width="16"></iconify-icon>
+                Wi-Fi
+              </div>
+            </div>
+          </div>
+
+          <!-- Mercedes Classe V -->
+          <div class="group border border-white/10 bg-stone-900/30 rounded-3xl p-6 hover:bg-white/10 transition-colors duration-300 flex flex-col items-center reveal delay-100 relative shadow-[0_0_30px_rgba(255,255,255,0.02)]">
+            <div class="absolute top-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-white/20 to-transparent"></div>
+            <div class="w-full aspect-[16/10] flex items-center justify-center mb-6 relative">
+              <div class="absolute inset-0 bg-gradient-to-t from-stone-950 to-transparent z-0"></div>
+              <img src="https://mcslimo.fr/wp-content/uploads/2023/04/vclass.png" alt="Mercedes Classe V" class="w-full object-contain relative z-10 opacity-90 group-hover:opacity-100 transition-opacity scale-105">
+            </div>
+            <span class="text-xs text-white uppercase tracking-widest mb-1">
+              Van Premium
+            </span>
+            <h3 class="text-lg font-medium tracking-tight text-white mb-6">
+              Mercedes Classe V
+            </h3>
+
+            <div class="w-full flex justify-between items-center border-t border-white/10 pt-4 text-xs text-stone-300">
+              <div class="flex items-center gap-1.5">
+                <iconify-icon icon="solar:users-group-rounded-linear" width="16"></iconify-icon>
+                7
+              </div>
+              <div class="flex items-center gap-1.5">
+                <iconify-icon icon="solar:case-minimalistic-linear" width="16"></iconify-icon>
+                7
+              </div>
+              <div class="flex items-center gap-1.5">
+                <iconify-icon icon="solar:wi-fi-router-linear" width="16"></iconify-icon>
+                Wi-Fi
+              </div>
+            </div>
+          </div>
+
+          <!-- Mercedes Classe S -->
+          <div class="group border border-white/5 bg-stone-900/10 rounded-3xl p-6 hover:bg-white/5 transition-colors duration-300 flex flex-col items-center reveal delay-200">
+            <div class="w-full aspect-[16/10] flex items-center justify-center mb-6 relative">
+              <div class="absolute inset-0 bg-gradient-to-t from-stone-950 to-transparent z-0"></div>
+              <img src="https://mcslimo.fr/wp-content/uploads/2023/04/sclass.png" alt="Mercedes Classe S" class="w-full object-contain relative z-10 opacity-80 group-hover:opacity-100 transition-opacity">
+            </div>
+            <span class="text-xs text-stone-500 uppercase tracking-widest mb-1">
+              Luxe
+            </span>
+            <h3 class="text-lg font-medium tracking-tight text-white mb-6">
+              Mercedes Classe S
+            </h3>
+
+            <div class="w-full flex justify-between items-center border-t border-white/5 pt-4 text-xs text-stone-400">
+              <div class="flex items-center gap-1.5">
+                <iconify-icon icon="solar:users-group-rounded-linear" width="16"></iconify-icon>
+                3
+              </div>
+              <div class="flex items-center gap-1.5">
+                <iconify-icon icon="solar:case-minimalistic-linear" width="16"></iconify-icon>
+                3
+              </div>
+              <div class="flex items-center gap-1.5">
+                <iconify-icon icon="solar:wi-fi-router-linear" width="16"></iconify-icon>
+                Wi-Fi
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="text-center text-xs text-stone-500 mt-8 font-light">
+          * D'autres modèles peuvent être mis à disposition selon vos besoins
+          spécifiques sur simple demande.
+        </p>
+      </section>
+
+      <!-- Google Reviews Section (New) -->
+      <section class="w-full max-w-7xl mx-auto py-24 px-6 border-t border-white/5 reveal">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+          <div>
+            <h2 class="text-2xl md:text-3xl font-medium tracking-tight text-white mb-4">
+              L'avis de nos clients
+            </h2>
+            <div class="flex items-center gap-3">
+              <span class="text-3xl font-medium text-white">5.0</span>
+              <div class="flex text-white">
+                <iconify-icon icon="solar:star-bold" width="18"></iconify-icon>
+                <iconify-icon icon="solar:star-bold" width="18"></iconify-icon>
+                <iconify-icon icon="solar:star-bold" width="18"></iconify-icon>
+                <iconify-icon icon="solar:star-bold" width="18"></iconify-icon>
+                <iconify-icon icon="solar:star-bold" width="18"></iconify-icon>
+              </div>
+              <span class="text-sm text-stone-400 font-light">
+                Sur la base de nos avis vérifiés
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Review 1 -->
+          <div class="border border-white/5 rounded-2xl p-6 bg-stone-900/20">
+            <div class="flex gap-1 text-white mb-4">
+              <iconify-icon icon="solar:star-bold" width="14"></iconify-icon>
+              <iconify-icon icon="solar:star-bold" width="14"></iconify-icon>
+              <iconify-icon icon="solar:star-bold" width="14"></iconify-icon>
+              <iconify-icon icon="solar:star-bold" width="14"></iconify-icon>
+              <iconify-icon icon="solar:star-bold" width="14"></iconify-icon>
+            </div>
+            <p class="text-sm text-stone-300 font-light leading-relaxed mb-6">
+              "Service impeccable pour mon transfert vers Orly. Le chauffeur
+              était en avance, le véhicule (Classe S) d'une propreté absolue.
+              Conduite très douce. Je recommande vivement Safety Transport."
+            </p>
+            <div class="flex items-center gap-3">
+              <div class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-xs font-medium text-white">
+                MJ
+              </div>
+              <span class="text-xs text-stone-400">Marc J.</span>
+            </div>
+          </div>
+
+          <!-- Review 2 -->
+          <div class="border border-white/5 rounded-2xl p-6 bg-stone-900/20">
+            <div class="flex gap-1 text-white mb-4">
+              <iconify-icon icon="solar:star-bold" width="14"></iconify-icon>
+              <iconify-icon icon="solar:star-bold" width="14"></iconify-icon>
+              <iconify-icon icon="solar:star-bold" width="14"></iconify-icon>
+              <iconify-icon icon="solar:star-bold" width="14"></iconify-icon>
+              <iconify-icon icon="solar:star-bold" width="14"></iconify-icon>
+            </div>
+            <p class="text-sm text-stone-300 font-light leading-relaxed mb-6">
+              "Nous avons réservé un Van pour nous rendre à Disneyland depuis
+              Paris intra-muros avec les enfants. Voyage spacieux, bouteilles
+              d'eau à disposition, service très courtois."
+            </p>
+            <div class="flex items-center gap-3">
+              <div class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-xs font-medium text-white">
+                SL
+              </div>
+              <span class="text-xs text-stone-400">Sophie L.</span>
+            </div>
+          </div>
+
+          <!-- Review 3 -->
+          <div class="border border-white/5 rounded-2xl p-6 bg-stone-900/20">
+            <div class="flex gap-1 text-white mb-4">
+              <iconify-icon icon="solar:star-bold" width="14"></iconify-icon>
+              <iconify-icon icon="solar:star-bold" width="14"></iconify-icon>
+              <iconify-icon icon="solar:star-bold" width="14"></iconify-icon>
+              <iconify-icon icon="solar:star-bold" width="14"></iconify-icon>
+              <iconify-icon icon="solar:star-bold" width="14"></iconify-icon>
+            </div>
+            <p class="text-sm text-stone-300 font-light leading-relaxed mb-6">
+              "Utilisé pour un déplacement professionnel de Paris vers Milan. Un
+              trajet longue distance qui s'est déroulé dans un confort parfait.
+              Mon bureau mobile le temps d'une journée."
+            </p>
+            <div class="flex items-center gap-3">
+              <div class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-xs font-medium text-white">
+                AD
+              </div>
+              <span class="text-xs text-stone-400">Antoine D.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Booking Form Section -->
+      <section id="booking" class="w-full py-32 px-6 border-t border-white/5 relative">
+        <!-- Subtle background accent -->
+        <div class="absolute inset-0 bg-stone-900/10 pointer-events-none"></div>
+
+        <div class="max-w-3xl mx-auto relative z-10 reveal">
+          <div class="text-center mb-12">
+            <h2 class="text-2xl md:text-3xl font-medium tracking-tight text-white mb-4">
+              Réserver votre trajet
+            </h2>
+            <p class="text-sm text-stone-400 font-light">
+              Obtenez une estimation immédiate pour votre prochain déplacement.
+            </p>
+          </div>
+
+          <div class="bg-stone-950 border border-white/10 rounded-3xl p-6 md:p-10 shadow-2xl">
+            <form class="flex flex-col gap-6">
+              <!-- Toggle Trip Type (Custom HTML UI) -->
+              <div class="flex p-1 bg-white/5 rounded-lg w-fit mx-auto mb-2 border border-white/5">
+                <label class="cursor-pointer relative">
+                  <input type="radio" name="triptype" class="peer sr-only" checked="">
+                  <div class="px-6 py-2 rounded-md text-xs font-medium text-stone-400 peer-checked:bg-white/10 peer-checked:text-white transition-all">
+                    Aller simple
+                  </div>
+                </label>
+                <label class="cursor-pointer relative">
+                  <input type="radio" name="triptype" class="peer sr-only">
+                  <div class="px-6 py-2 rounded-md text-xs font-medium text-stone-400 peer-checked:bg-white/10 peer-checked:text-white transition-all">
+                    Mise à disposition
+                  </div>
+                </label>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="flex flex-col gap-2">
+                  <label class="text-xs text-stone-400 font-medium ml-1">
+                    Adresse de départ
+                  </label>
+                  <div class="relative">
+                    <div class="absolute inset-y-0 left-4 flex items-center pointer-events-none">
+                      <iconify-icon icon="solar:map-point-linear" width="18" class="text-stone-500"></iconify-icon>
+                    </div>
+                    <input type="text" placeholder="Gare de Lyon, Paris..." class="w-full bg-white/5 border border-white/10 rounded-xl pl-12 pr-4 py-3.5 text-sm text-white placeholder:text-stone-600 outline-none focus:border-white/30 transition-colors font-light">
+                  </div>
+                </div>
+                <div class="flex flex-col gap-2">
+                  <label class="text-xs text-stone-400 font-medium ml-1">
+                    Adresse d'arrivée
+                  </label>
+                  <div class="relative">
+                    <div class="absolute inset-y-0 left-4 flex items-center pointer-events-none">
+                      <iconify-icon icon="solar:routing-2-linear" width="18" class="text-stone-500"></iconify-icon>
+                    </div>
+                    <input type="text" placeholder="Disneyland Paris..." class="w-full bg-white/5 border border-white/10 rounded-xl pl-12 pr-4 py-3.5 text-sm text-white placeholder:text-stone-600 outline-none focus:border-white/30 transition-colors font-light">
+                  </div>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-2 gap-6">
+                <div class="flex flex-col gap-2">
+                  <label class="text-xs text-stone-400 font-medium ml-1">
+                    Date
+                  </label>
+                  <input type="date" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3.5 text-sm text-white outline-none focus:border-white/30 transition-colors font-light [color-scheme:dark]">
+                </div>
+                <div class="flex flex-col gap-2">
+                  <label class="text-xs text-stone-400 font-medium ml-1">
+                    Heure
+                  </label>
+                  <input type="time" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3.5 text-sm text-white outline-none focus:border-white/30 transition-colors font-light [color-scheme:dark]">
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-2">
+                <label class="text-xs text-stone-400 font-medium ml-1">
+                  Sélection du véhicule
+                </label>
+                <div class="relative">
+                  <div class="absolute inset-y-0 left-4 flex items-center pointer-events-none">
+                    <iconify-icon icon="solar:steering-wheel-linear" width="18" class="text-stone-500"></iconify-icon>
+                  </div>
+                  <select class="w-full bg-white/5 border border-white/10 rounded-xl pl-12 pr-10 py-3.5 text-sm text-white appearance-none outline-none focus:border-white/30 transition-colors font-light cursor-pointer">
+                    <option value="" disabled="" selected="" class="bg-stone-900 text-stone-500">
+                      Choisir une catégorie
+                    </option>
+                    <option value="e" class="bg-stone-900">
+                      Mercedes Classe E (1-3 passagers)
+                    </option>
+                    <option value="v" class="bg-stone-900">
+                      Mercedes Classe V (1-7 passagers)
+                    </option>
+                    <option value="s" class="bg-stone-900">
+                      Mercedes Classe S (1-3 passagers)
+                    </option>
+                    <option value="other" class="bg-stone-900">
+                      Autre modèle (sur demande)
+                    </option>
+                  </select>
+                  <div class="absolute inset-y-0 right-4 flex items-center pointer-events-none">
+                    <iconify-icon icon="solar:alt-arrow-down-linear" width="18" class="text-stone-500"></iconify-icon>
+                  </div>
+                </div>
+              </div>
+
+              <button type="button" class="w-full bg-white text-stone-950 px-8 py-4 rounded-xl font-medium text-sm hover:bg-stone-200 transition-colors mt-2 flex items-center justify-center gap-2">
+                Demander une estimation
+                <iconify-icon icon="solar:arrow-right-linear" width="18" style="stroke-width: 1.5;"></iconify-icon>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Section (New) -->
+      <section class="w-full max-w-3xl mx-auto py-24 px-6 border-t border-white/5 reveal">
+        <h2 class="text-2xl md:text-3xl font-medium tracking-tight text-white mb-10 text-center">
+          Questions Fréquentes
+        </h2>
+
+        <div class="flex flex-col border-t border-white/5">
+          <details class="w-full border-b border-white/5 group cursor-pointer" name="faq">
+            <summary class="py-6 flex justify-between items-center text-sm font-medium text-white hover:text-stone-300 transition-colors">
+              Jusqu'où pouvez-vous effectuer des transferts ?
+              <iconify-icon icon="solar:alt-arrow-down-linear" width="20" class="text-stone-500 group-open:rotate-180 transition-transform"></iconify-icon>
+            </summary>
+            <div class="pb-6 text-sm text-stone-400 font-light leading-relaxed">
+              Bien que notre base soit à Paris, nous couvrons l'ensemble de la
+              France et effectuons régulièrement des transferts vers les grandes
+              villes européennes (Munich, Milan, Berlin, Amsterdam, Genève,
+              etc.). Demandez-nous un devis pour votre trajet longue distance.
+            </div>
+          </details>
+
+          <details class="w-full border-b border-white/5 group cursor-pointer" name="faq">
+            <summary class="py-6 flex justify-between items-center text-sm font-medium text-white hover:text-stone-300 transition-colors">
+              Comment se passe l'accueil à l'aéroport ou à la gare ?
+              <iconify-icon icon="solar:alt-arrow-down-linear" width="20" class="text-stone-500 group-open:rotate-180 transition-transform"></iconify-icon>
+            </summary>
+            <div class="pb-6 text-sm text-stone-400 font-light leading-relaxed">
+              Votre chauffeur vous attendra à la sortie de la zone douanière
+              (aéroports) ou en bout de quai (gares) avec une tablette
+              nominative. Il vous aidera avec vos bagages et vous conduira
+              directement au véhicule.
+            </div>
+          </details>
+
+          <details class="w-full border-b border-white/5 group cursor-pointer" name="faq">
+            <summary class="py-6 flex justify-between items-center text-sm font-medium text-white hover:text-stone-300 transition-colors">
+              Les tarifs sont-ils fixes ?
+              <iconify-icon icon="solar:alt-arrow-down-linear" width="20" class="text-stone-500 group-open:rotate-180 transition-transform"></iconify-icon>
+            </summary>
+            <div class="pb-6 text-sm text-stone-400 font-light leading-relaxed">
+              Oui, lors de votre réservation, nous vous communiquons un tarif
+              fixe et définitif. Il n'y a aucun frais caché lié au trafic ou au
+              temps de trajet (hors temps d'attente exceptionnel non prévu).
+            </div>
+          </details>
+
+          <details class="w-full border-b border-white/5 group cursor-pointer" name="faq">
+            <summary class="py-6 flex justify-between items-center text-sm font-medium text-white hover:text-stone-300 transition-colors">
+              Que se passe-t-il si mon vol ou mon train est en retard ?
+              <iconify-icon icon="solar:alt-arrow-down-linear" width="20" class="text-stone-500 group-open:rotate-180 transition-transform"></iconify-icon>
+            </summary>
+            <div class="pb-6 text-sm text-stone-400 font-light leading-relaxed">
+              Nous suivons en temps réel l'état de votre vol ou de votre train
+              grâce au numéro communiqué lors de la réservation. Le chauffeur
+              ajustera son heure d'arrivée en conséquence, sans frais
+              supplémentaires.
+            </div>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="w-full bg-stone-950 pt-24 pb-8 px-6 border-t border-white/5 relative overflow-hidden">
+      <div class="absolute inset-0 bg-[radial-gradient(circle_at_bottom,_var(--tw-gradient-stops))] from-white/5 via-stone-950 to-stone-950 pointer-events-none"></div>
+      <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between gap-16 mb-24 relative z-10">
+        <div class="flex flex-col max-w-sm">
+          <a href="#" class="text-2xl font-semibold tracking-tighter text-white mb-6">
+            Safety Transport.
+          </a>
+          <p class="text-sm text-stone-400 font-light leading-relaxed mb-8">
+            Votre partenaire d'excellence pour vos déplacements privés et
+            professionnels à Paris et dans toute l'Europe.
+          </p>
+          <div class="flex items-center gap-4">
+            <a href="https://wa.me/33782274920" class="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-stone-300 hover:bg-white/10 hover:text-white transition-all">
+              <iconify-icon icon="ic:baseline-whatsapp" width="18"></iconify-icon>
+            </a>
+            <a href="tel:+33782274920" class="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-stone-300 hover:bg-white/10 hover:text-white transition-all">
+              <iconify-icon icon="solar:phone-bold" width="18"></iconify-icon>
+            </a>
+            <a href="mailto:contact@safety-transport.fr" class="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-stone-300 hover:bg-white/10 hover:text-white transition-all">
+              <iconify-icon icon="solar:letter-bold" width="18"></iconify-icon>
+            </a>
+          </div>
+        </div>
+        <div class="flex gap-16 md:gap-24">
+          <div class="flex flex-col gap-4">
+            <span class="text-xs font-semibold uppercase tracking-widest text-white mb-2">
+              Navigation
+            </span>
+            <a href="#services" class="text-sm text-stone-400 hover:text-white transition-colors">
+              Services
+            </a>
+            <a href="#fleet" class="text-sm text-stone-400 hover:text-white transition-colors">
+              Flotte
+            </a>
+            <a href="#business" class="text-sm text-stone-400 hover:text-white transition-colors">
+              Business
+            </a>
+            <a href="#booking" class="text-sm text-stone-400 hover:text-white transition-colors">
+              Réservation
+            </a>
+          </div>
+          <div class="flex flex-col gap-4">
+            <span class="text-xs font-semibold uppercase tracking-widest text-white mb-2">
+              Légal
+            </span>
+            <a href="#" class="text-sm text-stone-400 hover:text-white transition-colors">
+              Mentions légales
+            </a>
+            <a href="#" class="text-sm text-stone-400 hover:text-white transition-colors">
+              CGV
+            </a>
+            <a href="#" class="text-sm text-stone-400 hover:text-white transition-colors">
+              Confidentialité
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="max-w-7xl mx-auto relative z-10">
+        <div class="w-full flex justify-center mb-8">
+          <h2 class="text-[14vw] sm:text-[12vw] font-bold tracking-tighter text-white/5 leading-none select-none pointer-events-none">
+            SAFETY
+          </h2>
+        </div>
+        <div class="flex flex-col md:flex-row items-center justify-between pt-8 border-t border-white/10 text-xs text-stone-500">
+          <p>© 2024 Safety Transport. Tous droits réservés.</p>
+          <div class="flex gap-4 mt-4 md:mt-0 font-medium">
+            <span class="text-stone-400">PARIS</span>
+            <span>•</span>
+            <span class="text-stone-400">EUROPE</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating Contact Button -->
+    <div class="fixed bottom-6 right-6 z-50 flex flex-col items-end gap-3">
+      <div class="bg-stone-900 border border-white/10 text-white px-4 py-3 rounded-2xl shadow-2xl text-xs font-medium backdrop-blur-md opacity-0 translate-y-2 transition-all duration-300 origin-bottom-right flex items-center gap-3" id="chat-tooltip">
+        <div class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></div>
+        Besoin d'un chauffeur ? Réservez sur WhatsApp.
+      </div>
+      <a href="https://wa.me/33782274920" target="_blank" class="w-14 h-14 bg-[#25D366] rounded-full flex items-center justify-center shadow-[0_0_30px_rgba(37,211,102,0.3)] text-white hover:scale-110 transition-transform" onmouseenter="document.getElementById('chat-tooltip').classList.remove('opacity-0', 'translate-y-2')" onmouseleave="document.getElementById('chat-tooltip').classList.add('opacity-0', 'translate-y-2')">
+        <iconify-icon icon="ic:baseline-whatsapp" width="32"></iconify-icon>
+      </a>
+    </div>
+
+    <!-- Scroll Animation Logic -->
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+          const observerOptions = {
+              root: null,
+              rootMargin: '0px',
+              threshold: 0.1
+          };
+
+          const observer = new IntersectionObserver((entries, observer) => {
+              entries.forEach(entry => {
+                  if (entry.isIntersecting) {
+                      entry.target.classList.add('active');
+                      observer.unobserve(entry.target);
+                  }
+              });
+          }, observerOptions);
+
+          document.querySelectorAll('.reveal').forEach((el) => {
+              observer.observe(el);
+          });
+      });
+    </script>
+  
+</body></html>
